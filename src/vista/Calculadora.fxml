@@ -9,7 +9,7 @@
       prefHeight="400.0" prefWidth="600.0"
       xmlns="http://javafx.com/javafx/25"
       xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="entidades.Cliente">
+      fx:controller="vista.CalculadoraControlador">
    <children>
       <Button fx:id="btnsuma" layoutX="116.0" layoutY="200.0" mnemonicParsing="false" text="Sumar" onAction="#suma" />
       <Button fx:id="btnresta" layoutX="194.0" layoutY="200.0" mnemonicParsing="false" text="Restar" onAction="#resta"  />
